@@ -1267,22 +1267,6 @@ export const register: Register = on => {
     return { text: USAGE }
   })
 
-  // A button above the prompt opens and closes the pane, like /flows. It is drawn above whatever band the
-  // plugins beneath draw (another mod's bar stays under it, whole), and yields to a survey.
-  on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {
-    if (e.props.hasSurvey) return next(e)
-    const below = await next(e).catch(() => null)
-    const { Box, Button } = $.ui.resolve(e)
-    return (
-      <Box flexDirection="column">
-        <Box justifyContent="flex-end">
-          <Button key="flows-toggle" label="Flows" onPress={() => void togglePane($)} />
-        </Box>
-        {below}
-      </Box>
-    )
-  })
-
   // A flow picked in the pane's picker (picker.tsx).
   on('ui.message', async ($, e, next) => {
     const data = e.data as { show?: unknown } | null

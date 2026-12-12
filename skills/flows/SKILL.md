@@ -46,4 +46,4 @@ Starting a run reports what its last finished run took. Ceilings are checked whe
 
 ## The pane
 
-Opened with `manage` `open`, `/flows`, or the Flows button above the prompt. It shows one flow at a time, picked from the card at the top; under it the run's time, tokens and share of the weekly limit, its warnings and folder, and one row per step. Everything else is asked in the chat.
+Opened with `manage` `open` or `/flows`. It shows one flow at a time, picked from the card at the top; under it the run's time, tokens and share of the weekly limit, its warnings and folder, and one row per step. Everything else is asked in the chat.
